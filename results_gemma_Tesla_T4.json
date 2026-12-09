@@ -1,0 +1,64 @@
+{
+  "run_id": "Tesla_T4_20261209_050346",
+  "platform": "gpu",
+  "device_kind": "Tesla T4",
+  "n_devices": 1,
+  "jax": "0.11.1",
+  "flax": "n/a",
+  "optax": "n/a",
+  "python": "3.13.16",
+  "colab_runtime": "release-colab-external-images_20261207-060052_RC00",
+  "keras": "3.15.1",
+  "keras_hub": "0.26.0",
+  "preset": "gemma3_instruct_1b",
+  "lora_rank": 4,
+  "seq_len": 256,
+  "batch": 1,
+  "n_examples": 1000,
+  "epochs": 1,
+  "model_load_s": 20.361583870999993,
+  "epoch_s_wallclock": [
+    363.0295560490001
+  ],
+  "first_step_s_incl_compile": 27.97991624400015,
+  "steady_step_ms_median": 339.0921310001431,
+  "steady_epoch_s_estimate": 339.0921310001431,
+  "tokens_per_s_steady": 754.9570650458177,
+  "final_loss": 0.7443156242370605,
+  "final_acc": 0.49372434616088867,
+  "peak_mem_gb": 6.426,
+  "samples_before": [
+    {
+      "prompt": "What should I do on a trip to Europe?",
+      "output": "Instruction:\nWhat should I do on a trip to Europe?\n\nResponse:\nEurope offers a huge and diverse range of experiences! To help you plan the perfect trip, here's a breakdown of suggestions based on different interests and budgets:\n\n**1. Popular Destinations (Good for First-Timers):**\n\n*   **Paris:** Iconic landmarks like the Eiffel Tower, Louvre Museum, and Notre Dame Cathedral. Romantic atmosphere, world-class cuisine.\n*   **Rome:** Ancient history, stunning architecture (Colosseum, Roman Forum), delicious pasta and pizza.\n*   **London:** Royal history, vibrant theater scene, museums galore (British Museum, National Gallery).\n*   **Barcelona:** Unique architecture (Gaud\u00ed's Sagrada Familia), beaches, lively nightlife.\n*   **Amsterdam:** Canals, museums (Rijksmuseum, Van Gogh Museum), charming architecture, cycling culture.\n\n**2. Budget-Friendly Options:**\n\n*   **Portugal:** Affordable cost of living, beautiful coastline, delicious seafood, charming towns.\n*   **Czech Republic:** Historic cities, beer gardens, affordable accommodation.\n*   **Hungary:** Thermal baths, vibrant culture, delicious food (goulash).\n*   **Poland",
+      "gen_s": 26.53304507100006
+    },
+    {
+      "prompt": "Explain the process of photosynthesis in a way that a child could understand.",
+      "output": "Instruction:\nExplain the process of photosynthesis in a way that a child could understand.\n\nResponse:\nOkay, imagine you're a plant! Plants are like little food factories.\n\nThey need sunlight, like you need sunshine to play outside. That\u2019s how they get their energy.\n\nThen, they drink water from the ground through their roots, just like you drink water with a straw.\n\nPlants also breathe in a gas called carbon dioxide, which is what we breathe *out*.  It's like a little ingredient for their food.\n\nNow, here\u2019s the cool part \u2013 the plant uses the sunlight energy to mix the water and carbon dioxide. It makes sugar (which is their food!) and oxygen.\n\nSo, plants are really amazing because they make their own food and give us the air we need to breathe!\n\nDoes that make sense?\n\n---\n\n**Explanation of why this is a good response for a child:**\n\n* **Relatable Analogy:** Using the analogy of a plant being a \"food factory\" makes it easy to understand. Children are more likely to connect with this.\n* **Simple Language:** Avoids complicated scientific terms and uses straightforward language.\n* **Key Steps Explained:** It breaks down the",
+      "gen_s": 4.449082008000005
+    },
+    {
+      "prompt": "Write a short email to my professor asking for an extension on a homework.",
+      "output": "Instruction:\nWrite a short email to my professor asking for an extension on a homework.\n\nResponse:\nSubject: Request for Extension - [Your Name] - [Assignment Name]\n\nDear Professor [Professor's Last Name],\n\nI am writing to respectfully request an extension on the [Assignment Name] assignment, which is currently due on [Original Due Date].\n\nI am encountering [briefly state reason for request - e.g., unexpected difficulties with a personal matter, a heavy workload, or a challenge with the assignment]. This has significantly impacted my ability to dedicate the necessary time and focus to complete the assignment to the best of my ability.\n\nI would be grateful if you could grant me an extension until [Proposed New Due Date]. I understand the importance of meeting deadlines and I am committed to ensuring this assignment is completed to a high standard.\n\nThank you for your time and consideration.\n\nSincerely,\n\n[Your Name]\n[Student ID Number]\n\n---\n\n**Important Considerations:**\n\n*   **Replace the bracketed information:** Make sure you fill in the correct details.\n*   **Be concise:** Keep the email brief and to the point.\n*   **Be honest (but don't overshare):** Briefly explain",
+      "gen_s": 4.420619717999898
+    }
+  ],
+  "samples_after": [
+    {
+      "prompt": "What should I do on a trip to Europe?",
+      "output": "Instruction:\nWhat should I do on a trip to Europe?\n\nResponse:\nEurope is one of the most popular travel destinations around the world. Europe offers a wide range of experiences, from cultural and historical attractions to natural and outdoor activities.Europe is a great place to visit if you are looking for a unique travel experience.",
+      "gen_s": 23.919630681999934
+    },
+    {
+      "prompt": "Explain the process of photosynthesis in a way that a child could understand.",
+      "output": "Instruction:\nExplain the process of photosynthesis in a way that a child could understand.\n\nResponse:\nPhotosynthesis is how plants make their own food.  Think of plants like little chefs, and they need ingredients to cook. They use sunlight, water (which they get through their roots), and carbon dioxide (which you breathe out!). Plants have these ingredients in their leaves. The sun provides the energy to mix the ingredients together, and they make sugar, which is the plants food.  They also make oxygen, which is the air we breathe.  So, plants use sunlight to make food and air. ",
+      "gen_s": 2.3121203119999336
+    },
+    {
+      "prompt": "Write a short email to my professor asking for an extension on a homework.",
+      "output": "Instruction:\nWrite a short email to my professor asking for an extension on a homework.\n\nResponse:\nDear Professor [Professor's Last Name],\nI am writing to request an extension on the homework assignment.I am currently facing some unexpected challenges in my studies, and I am finding it difficult to complete the assignment to the best of my ability by the deadline. Would it be at all possible to have an extension until next week?Thank you for your understanding and consideration of this request.\nSincerely,\\\n[Your Name]",
+      "gen_s": 1.9598557619997337
+    }
+  ]
+}

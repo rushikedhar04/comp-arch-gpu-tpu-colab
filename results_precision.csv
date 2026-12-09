@@ -1,0 +1,7 @@
+run_id,platform,device_kind,n_devices,jax,flax,optax,python,colab_runtime,keras,jax_devices,n,mode,max_abs_error,relative_l2_error
+Tesla_T4_20261208_201550,gpu,Tesla T4,1,0.11.1,0.12.12,0.2.9,3.13.16,release-colab-external-images_20261207-060052_RC00,3.15.1,[CudaDevice(id=0)],1024,fp32-highest,0.0,0.0
+Tesla_T4_20261208_201550,gpu,Tesla T4,1,0.11.1,0.12.12,0.2.9,3.13.16,release-colab-external-images_20261207-060052_RC00,3.15.1,[CudaDevice(id=0)],1024,fp32-default,0.0,0.0
+Tesla_T4_20261208_201550,gpu,Tesla T4,1,0.11.1,0.12.12,0.2.9,3.13.16,release-colab-external-images_20261207-060052_RC00,3.15.1,[CudaDevice(id=0)],1024,bf16,0.561798095703125,0.0028764320894561
+TPU_v5_lite_20261208_221155,tpu,TPU v5 lite,1,0.11.2,0.12.12,0.2.9,3.13.18,release-colab-external-images_20261207-060052_RC00,3.15.1,"[TpuDevice(id=0, process_index=0, coords=(0,0,0), core_on_chip=0)]",1024,fp32-highest,0.0,0.0
+TPU_v5_lite_20261208_221155,tpu,TPU v5 lite,1,0.11.2,0.12.12,0.2.9,3.13.18,release-colab-external-images_20261207-060052_RC00,3.15.1,"[TpuDevice(id=0, process_index=0, coords=(0,0,0), core_on_chip=0)]",1024,fp32-default,0.3664379119873047,0.0023484654146921
+TPU_v5_lite_20261208_221155,tpu,TPU v5 lite,1,0.11.2,0.12.12,0.2.9,3.13.18,release-colab-external-images_20261207-060052_RC00,3.15.1,"[TpuDevice(id=0, process_index=0, coords=(0,0,0), core_on_chip=0)]",1024,bf16,0.561492919921875,0.0028751233515037
